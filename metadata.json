@@ -1,0 +1,8 @@
+{
+  "name": "Anahtar Parti Başakşehir",
+  "description": "Başakşehir İlçe Başkanlığı Mali Takip ve Üye Yönetim Paneli",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
